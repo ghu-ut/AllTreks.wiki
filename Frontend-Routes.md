@@ -1,0 +1,24 @@
+* `/` 
+  * `Homepage`
+  * `SearchComponent`
+* `/signup`
+  * `SessionForm`
+* `/login`
+  * `SessionForm`
+* `/parks/:park_name`
+  * `ParkComponent`
+  * `TrailIndex`
+    * `TrailIndexItem`
+* `/trail/:trail_name`
+  * `TrailComponent`
+    * `ReviewForm`
+    * `ReviewIndex`
+      * `ReviewIndexItem`
+* `/members/:id`
+  * `ProfileComponent`
+* `/members/:id/reviews`
+  * `ReviewIndex`
+* `/my/profile/edit`
+  * `ProfileForm`
+* `/my/review/:id/edit`
+  * `ReviewForm`
